@@ -1,6 +1,4 @@
-<h1 align="center">LoRe</h1>
-
-<h3 align="center">Look Before You Reason: Implicit Visual Thinking for Efficient Multimodal Reasoning</h3>
+<h1 align="center">Look Before You Reason: Implicit Visual Thinking for Efficient Multimodal Reasoning</h1>
 
 <p align="center">
   <a href="https://zerchen.github.io/">Zerui Chen</a> ·
