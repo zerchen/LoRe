@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials*
+
+# Experiment artifacts
+data/
+datasets/
+pretrained/
+checkpoints/
+checkpoint-[0-9]*/
+*.safetensors
+*.safetensors.index.json
+*.bin
+*.bin.index.json
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.distcp
+*.gguf
+*.onnx
+experiments/
+outputs/
+runs/
+logs/
+wandb/
+.cache/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

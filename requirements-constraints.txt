@@ -1,0 +1,22 @@
+# Shared runtime versions from the Qwen2.5-VL and Qwen3-VL training runs.
+accelerate==1.13.0
+apache-tvm-ffi==0.1.10
+compressed-tensors==0.15.0.1
+datasets==4.8.4
+decord2==3.3.0
+deepspeed==0.18.9
+megatron-core==0.13.1
+numpy==1.26.4
+nvidia-cutlass-dsl==4.3.5
+omegaconf==2.4.0.dev4
+peft==0.19.0
+pillow==12.2.0
+pyarrow==23.0.1
+qwen-agent==0.0.34
+qwen-vl-utils==0.0.14
+ray==2.55.0
+tensordict==0.12.1
+tokenizers==0.22.2
+torch-c-dlpack-ext==0.1.5
+torchdata==0.11.0
+uvloop==0.21.0
